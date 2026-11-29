@@ -1,7 +1,7 @@
 { config, pkgs, ... }:
 let dotfiles = "${config.home.homeDirectory}/nix-config/dotfiles"; in
 {
-  home.packages = [ pkgs.yazi ];
+  home.packages = [ pkgs.yazi pkgs.file ];
 
   xdg = {
     configFile."yazi".source =
