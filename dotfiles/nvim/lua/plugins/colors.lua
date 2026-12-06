@@ -5,6 +5,12 @@ return {
 	config = function()
 	    require('tokyonight').setup({
 		transparent = true,
+		on_highlights = function(highlights, colors)
+			highlights.LineNr = { fg = colors.dark5 }
+			highlights.LineNrAbove = { fg = colors.dark5 }
+			highlights.LineNrBelow = { fg = colors.dark5 }
+			highlights.Comment = { fg = colors.dark5, italic = true }
+		end,
 	    })
 	    vim.cmd.colorscheme('tokyonight')
 	end

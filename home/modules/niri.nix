@@ -9,4 +9,6 @@ in
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/niri/config.kdl";
   xdg.configFile."niri/noctalia.kdl".source =
     config.lib.file.mkOutOfStoreSymlink "${dotfiles}/niri/noctalia.kdl";
+  home.file.".local/bin/focus-mode.sh".source =
+    config.lib.file.mkOutOfStoreSymlink "${dotfiles}/scripts/focus-mode.sh";
 }
