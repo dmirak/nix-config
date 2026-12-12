@@ -16,6 +16,7 @@
     ./modules/fuzzel.nix
     ./modules/gtk.nix
     ./modules/btop.nix
+    ./modules/tmux.nix
     ./modules/fastfetch.nix
     ./modules/wallpaper.nix
     ./modules/civ5.nix
